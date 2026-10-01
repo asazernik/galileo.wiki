@@ -1,1 +1,1 @@
-Welcome to the galileo wiki!
+This is a wiki for my personal fork, for keeping track of TODOs and notes.
