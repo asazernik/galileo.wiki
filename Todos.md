@@ -1,0 +1,2 @@
+- Call `self.renderer.trim_textures()` in `EguiMapState::draw()`. Alternatively, move the call into `render_to_texture_view()` so that every render path trims.
+- In `resize_map()`, call `free_texture(&self.texture_id)` before replacing the id with the newly registered one. Alternately, cache the old texture_id and reuse it in ??? circumstances?
